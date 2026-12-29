@@ -105,13 +105,13 @@ const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&
 const EX={
  chest:{n:'Chest press',v:'MJDtYLkFWEI',c:'Set the seat so the handles line up with mid-chest. Keep your shoulder blades back against the pad.'},
  incline:{n:'Incline press',v:'LiDArz1R2NU',c:"Handles start around upper chest. Lower slowly and don't shrug."},
- fly:{n:'Pec fly',v:'ybi3NPUK47M',c:'Keep a slight bend in your elbows and squeeze for a second. Stop the stretch before your shoulders feel strained.'},
+ fly:{n:'Pec fly',v:'ybi3NPUK47M',c:'Machine. Keep a slight bend in your elbows and squeeze for a second. Stop the stretch before your shoulders feel strained.'},
  lateral:{n:'Lateral raise',v:'BZYa6ae_yDQ',c:"Lead with your elbows, go to about shoulder height, and don't swing. Start very light."},
  triext:{n:'Triceps extension',v:'T_r1sB7Q4X0',c:'Keep your upper arms still and straighten fully.'},
  widepull:{n:'Wide-grip lat pulldown',v:'AHWu5VutP2k',c:'Lock your thighs under the pad. Pull the bar to your upper chest by driving your elbows down.'},
  row:{n:'Seated row',v:'TXPefiUFMvw',c:'Keep your chest tall. Pull your elbows back, squeeze your shoulder blades, then let the weight back slowly.'},
  closepull:{n:'Close-grip pulldown',v:'IjoFCmLX7z0',c:"Pull the handle to your upper chest with elbows close to your sides. Don't lean far back."},
- rear:{n:'Rear delt fly',v:'e4dJ1QoxUtI',c:'Face the pad on the reversed pec fly machine. Sweep your arms out and back without shrugging.'},
+ rear:{n:'Rear delt fly',v:'e4dJ1QoxUtI',c:"Pec fly machine set in reverse, facing the pad. Sweep your arms out and back without shrugging. If it doesn't reverse, do one arm at a time on a single cable."},
  curl:{n:'Bicep curl',v:'XFAYzZgcbSc',c:'Keep your upper arms on the pad. Curl up, then take about two seconds to lower.'},
  legpress:{n:'Leg press',v:'pihPoN_8IPs',c:"Feet shoulder width and flat. Lower until your knees are near 90 degrees and don't lock them at the top."},
  legcurl:{n:'Leg curl',v:'pasQYajR_eI',c:'Line your knees up with the pivot of the machine. Curl fully and return slowly.'},
@@ -129,8 +129,8 @@ const EX={
  hammer:{n:'Rope hammer curl',v:'PslvRTdHJHY',c:'Pulley at the bottom, rope attached, palms facing each other. Keep your elbows at your sides and curl without swinging. Backup: bicep curl machine.'},
  backext:{n:'Back extension',v:'sRFFS-DZ3SU',c:'Machine. Start light. Push back slowly until your body is straight, without arching past that, then return with control.'}};
 let DAYS={
- push:{n:'Push',w:'Monday',m:'Chest, shoulders and triceps',x:[['chest',3,8,12],['incline',3,8,12],['cablefly',2,12,15],['cablelat',3,12,15],['pushdown',3,10,15],['overheadtri',3,10,15]]},
- pull:{n:'Pull',w:'Tuesday',m:'Back, rear shoulders and biceps',x:[['widepull',3,8,12],['cablerow',3,8,12],['closepull',2,10,12],['cablerear',3,12,15],['cablecurl',3,10,15],['hammer',3,10,15]]},
+ push:{n:'Push',w:'Monday',m:'Chest, shoulders and triceps',x:[['chest',3,8,12],['incline',3,8,12],['fly',2,12,15],['cablelat',3,12,15],['pushdown',3,10,15],['overheadtri',3,10,15]]},
+ pull:{n:'Pull',w:'Tuesday',m:'Back, rear shoulders and biceps',x:[['widepull',3,8,12],['cablerow',3,8,12],['closepull',2,10,12],['rear',3,12,15],['cablecurl',3,10,15],['hammer',3,10,15]]},
  legs:{n:'Legs and abs',w:'Thursday',m:'Quads, hamstrings, calves and abs',x:[['legpress',3,10,12],['legcurl',3,10,15],['legext',2,12,15],['calf',3,12,15],['backext',3,12,15],['cablecrunch',3,12,15]]},
  upper:{n:'Upper',w:'Friday or Saturday',m:'Width and arms',x:[['incline',3,8,12],['widepull',3,8,12],['cablerow',2,10,12],['cablelat',3,12,15],['cablecurl',3,10,15],['pushdown',3,10,15]]}};
 const HOSTED=!window.claude; // on its own site: log lives on the device, the sheet is read by its shared link
